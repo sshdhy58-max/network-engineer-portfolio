@@ -29,5 +29,3 @@ Status: Completed
 
 ## Evidence
 ![Network Topology](Topology.png)
-### Network Topology
-![Network Topology](Topology.pn
