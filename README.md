@@ -26,3 +26,10 @@ Evidence
 Learning Outcome
 Practiced basic LAN setup, IPv4 configuration, connectivity testing, and MAC address learning.
 Status: Completed
+
+## Evidence
+
+### Network Topology
+![Network Topology](Topology.png)
+### Network Topology
+![Network Topology](Topology.png)
