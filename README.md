@@ -28,8 +28,6 @@ Practiced basic LAN setup, IPv4 configuration, connectivity testing, and MAC add
 Status: Completed
 
 ## Evidence
-
-### Network Topology
 ![Network Topology](Topology.png)
 ### Network Topology
-![Network Topology](Topology.png)
+![Network Topology](Topology.pn
